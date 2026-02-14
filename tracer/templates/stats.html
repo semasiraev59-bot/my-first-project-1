@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Статистика</h2>
+
+<ul>
+    <li>Курс:{{ total_course }} минуты</li>
+    <li>Спорт:{{ total_sport }} минуты</li>
+    <li>Книга:{{ total_book}} минуты</li>
+</ul>
+
+<button onclick="location.href='/'">назад</button>
+{% endblock %}
